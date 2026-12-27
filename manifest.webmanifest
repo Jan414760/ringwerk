@@ -1,7 +1,7 @@
 {
-  "name": "Ringwerk",
-  "short_name": "Ringwerk",
-  "description": "Schiebe-Puzzle in einer Maschine, die nach jedem gelösten Raum weiter nach außen wächst.",
+  "name": "Tiv",
+  "short_name": "Tiv",
+  "description": "Zwei Karten voller Schiebe-Rätsel: eine Maschine, die nach außen wächst, und ein vergessenes Stadion.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
