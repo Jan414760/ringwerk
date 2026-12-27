@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#14110f" />
+    <title>Ringwerk</title>
+    <meta name="description" content="Schiebe-Puzzle in einer Maschine, die nach jedem gelösten Raum weiter nach außen wächst." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ringwerk" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-xKB6pb_t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-lcXuCkpL.css">
+  </head>
+  <body>
+    <canvas id="view" aria-label="Spielfeld"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="sign" aria-live="polite" hidden><b></b><span></span></div>
+    <header id="hud">
+      <div><strong id="room-name"></strong><time id="timer" title="Zeit auf diesem Weg"></time></div>
+      <span id="counter"></span>
+    </header>
+    <nav id="controls" aria-label="Spielsteuerung">
+      <button id="b-undo" title="Rückgängig (Z)"><i>↶</i><span>Zurück</span></button>
+      <button id="b-reset" title="Raum zurücksetzen (R)"><i>⟲</i><span>Raum neu</span></button>
+      <button id="b-map" title="Weltkarte (M)"><i>◎</i><span>Karte</span></button>
+      <button id="b-menu" title="Menü"><i>☰</i><span>Menü</span></button>
+    </nav>
+    <div id="dpad" hidden>
+      <button data-dir="0" aria-label="Hoch">▲</button>
+      <button data-dir="3" aria-label="Links">◀</button>
+      <button data-dir="1" aria-label="Rechts">▶</button>
+      <button data-dir="2" aria-label="Runter">▼</button>
+    </div>
+    <section id="card" hidden aria-live="polite">
+      <h2></h2>
+      <p></p>
+      <ul></ul>
+      <table hidden></table>
+      <small hidden></small>
+      <button id="b-card">Weiter</button>
+      <button id="b-again" hidden>Neuer Durchlauf</button>
+    </section>
+    <dialog id="start" aria-labelledby="s-title">
+      <svg id="s-rings" viewBox="-85 -85 170 170" aria-hidden="true"></svg>
+      <h1 id="s-title">Ringwerk</h1>
+      <p id="s-info"></p>
+      <button id="s-go"><b></b><span></span></button>
+      <button id="s-new">Neuer Durchlauf</button>
+      <button id="s-endings"></button>
+      <button id="s-sound"></button>
+      <button id="s-install" hidden>Als App installieren</button>
+      <button id="s-update" hidden>Neue Fassung laden</button>
+      <p id="s-ios" hidden>Als App: unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.</p>
+      <details><summary>Steuerung und Wertung</summary></details>
+    </dialog>
+    <dialog id="menu">
+      <h2>Ringwerk</h2>
+      <button id="m-continue">Weiterspielen</button>
+      <button id="m-skip">Raum mit eigener Lösung überspringen</button>
+      <button id="m-text">Letzten Text zeigen</button>
+      <button id="m-endings"></button>
+      <button id="m-sound"></button>
+      <button id="m-dpad"></button>
+      <button id="m-new">Neuer Durchlauf</button>
+      <button id="m-start">Zum Startbildschirm</button>
+      <p class="help">
+        <b>PC:</b> Pfeile oder WASD, Z rückgängig, R zurücksetzen, M Karte, T Ton.<br />
+        <b>Handy:</b> Wischen für ein Feld, wischen und halten zum Weiterlaufen.<br />
+        <b>Wege:</b> Offene Türen bleiben offen. Du kannst jederzeit umkehren, auch aus einem ungelösten Raum.<br />
+        <b>Zeit:</b> Die Uhr läuft nur in ungelösten Räumen und steht bei offenen Texten und Menüs.<br />
+        <b>Punkte:</b> Jeder Raum auf deinem Weg bringt bis zu 2.500: 1.000 für wenige Züge, 750 für die Zeit, je 375 für wenig „Zurück“ und wenig „Raum neu“. Übersprungene Räume bringen keine.
+      </p>
+    </dialog>
+    <dialog id="endings">
+      <h2></h2>
+      <div></div>
+      <button id="e-close">Schließen</button>
+    </dialog>
+  </body>
+</html>
