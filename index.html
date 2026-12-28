@@ -12,8 +12,8 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-FkeO7wTR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B5Uz3PEw.css">
+    <script type="module" crossorigin src="./assets/index-HIA_mJ7M.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BBxeO-uX.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -47,11 +47,12 @@
     <dialog id="start" aria-labelledby="s-title">
       <svg id="s-rings" viewBox="-85 -85 170 170" aria-hidden="true"></svg>
       <h1 id="s-title">Tiv</h1>
-      <div id="s-maps" role="group" aria-label="Karte wählen"><button data-map="ring">Ringwerk</button><button data-map="stadium">Stadion</button></div>
+      <div id="s-maps" role="group" aria-label="Karte wählen"><button data-map="ring">Ringwerk</button><button data-map="stadium">Stadion</button><button data-map="garage">Parkhaus</button></div>
       <p id="s-info"></p>
       <button id="s-go"><b></b><span></span></button>
       <button id="s-new">Neuer Durchlauf</button>
       <button id="s-endings"></button>
+      <button id="s-skins"></button>
       <button id="s-sound"></button>
       <button id="s-install" hidden>Als App installieren</button>
       <button id="s-update" hidden>Neue Fassung laden</button>
@@ -64,6 +65,7 @@
       <button id="m-skip">Raum mit eigener Lösung überspringen</button>
       <button id="m-text">Letzten Text zeigen</button>
       <button id="m-endings"></button>
+      <button id="m-skins"></button>
       <button id="m-sound"></button>
       <button id="m-dpad"></button>
       <button id="m-new">Neuer Durchlauf</button>
@@ -76,6 +78,23 @@
         <b>Zeit:</b> Die Uhr läuft nur in ungelösten Räumen und steht bei offenen Texten und Menüs.<br />
         <b>Punkte:</b> Jeder Raum auf deinem Weg bringt bis zu 2.500: 1.000 für wenige Züge, 750 für die Zeit, je 375 für wenig „Zurück“ und wenig „Raum neu“. Übersprungene Räume bringen keine.
       </p>
+    </dialog>
+    <dialog id="chest" aria-labelledby="c-title">
+      <canvas id="c-art" aria-hidden="true"></canvas>
+      <button id="c-open" aria-label="Truhe öffnen"><span>Drück auf die Truhe</span></button>
+      <div>
+        <p id="c-tier"></p>
+        <h2 id="c-title"></h2>
+        <button id="c-ok">Weiter</button>
+        <button id="c-wear">Gleich anziehen</button>
+        <small>Umziehen geht jederzeit im Menü unter „Skins“.</small>
+      </div>
+    </dialog>
+    <dialog id="skins" aria-labelledby="k-title">
+      <h2 id="k-title"></h2>
+      <p>In jedem Raum, den Tiv zum ersten Mal betritt, steht eine Truhe. Jede Map hat ihre eigenen Skins, tragen kannst du sie überall.</p>
+      <div id="k-list"></div>
+      <button id="k-close">Schließen</button>
     </dialog>
     <dialog id="endings">
       <h2></h2>
