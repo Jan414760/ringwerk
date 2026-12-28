@@ -11,9 +11,9 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-BUZVtz6c.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BBxeO-uX.css">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-BJ0CfA7n.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D5maRMTL.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -82,17 +82,19 @@
     <dialog id="chest" aria-labelledby="c-title">
       <canvas id="c-art" aria-hidden="true"></canvas>
       <button id="c-open" aria-label="Truhe öffnen"><span>Drück auf die Truhe</span></button>
+      <p id="c-info"></p>
       <div>
         <p id="c-tier"></p>
         <h2 id="c-title"></h2>
         <button id="c-ok">Weiter</button>
         <button id="c-wear">Gleich anziehen</button>
+        <button id="c-all"></button>
         <small>Umziehen geht jederzeit im Menü unter „Skins“.</small>
       </div>
     </dialog>
     <dialog id="skins" aria-labelledby="k-title">
       <h2 id="k-title"></h2>
-      <p>In jedem Raum, den Tiv zum ersten Mal betritt, steht eine Truhe. Jede Map hat ihre eigenen Skins, tragen kannst du sie überall.</p>
+      <p>Für jeden Raum, den du zum ersten Mal löst, gibt es eine Truhe. Jede Map hat ihre eigenen Skins, tragen kannst du sie überall.</p>
       <div id="k-list"></div>
       <button id="k-close">Schließen</button>
     </dialog>
@@ -100,6 +102,6 @@
       <h2></h2>
       <div></div>
       <button id="e-close">Schließen</button>
-    </dialog>
+    </dialog>
   </body>
 </html>
