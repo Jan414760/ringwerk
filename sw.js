@@ -1,5 +1,5 @@
-const CACHE = 'ringwerk-6f97fc7a8d2d';
-const FILES = ["apple-touch-icon.png","assets/index-BJ0CfA7n.js","assets/index-D5maRMTL.css","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","./","manifest.webmanifest"];
+const CACHE = 'ringwerk-7e1df48a5d94';
+const FILES = ["apple-touch-icon.png","assets/index-D5maRMTL.css","assets/index-bxICzvrN.js","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","./","manifest.webmanifest"];
 addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))));
 addEventListener('activate', (e) => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('ringwerk-') && k !== CACHE) await caches.delete(k);
