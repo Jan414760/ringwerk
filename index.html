@@ -11,9 +11,9 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-CotkFWdn.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dh2FbVpc.css">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-qJI6H-LE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bn6-UpIU.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -45,9 +45,9 @@
       <button id="b-again" hidden>Neuer Durchlauf</button>
     </section>
     <dialog id="start" aria-labelledby="s-title">
-      <svg id="s-rings" viewBox="-85 -85 170 170" aria-hidden="true"></svg>
-      <h1 id="s-title">Tiv</h1>
+      <div id="s-top"><canvas id="s-scene" aria-hidden="true"></canvas><h1 id="s-title">Tiv</h1></div>
       <div id="s-maps" role="group" aria-label="Karte wählen"><button data-map="ring">Ringwerk</button><button data-map="stadium">Stadion</button><button data-map="garage">Parkhaus</button><button data-map="lighthouse">Leuchtturm</button></div>
+      <canvas id="s-plan" aria-hidden="true"></canvas>
       <p id="s-info"></p>
       <button id="s-go"><b></b><span></span></button>
       <button id="s-new">Neuer Durchlauf</button>
@@ -105,6 +105,6 @@
       <h2></h2>
       <div></div>
       <button id="e-close">Schließen</button>
-    </dialog>
+    </dialog>
   </body>
 </html>
