@@ -1,4 +1,4 @@
-const CACHE = 'ringwerk-a04f74182e3a';
+const CACHE = 'ringwerk-3754d78f102c';
 const FILES = ["apple-touch-icon.png","assets/index-CotkFWdn.js","assets/index-Dh2FbVpc.css","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","./","manifest.webmanifest"];
 addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))));
 addEventListener('activate', (e) => e.waitUntil((async () => {
