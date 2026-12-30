@@ -12,8 +12,8 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-YkrmZJ3F.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BMU4-0R8.css">
+    <script type="module" crossorigin src="./assets/index-BCSUrzU7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Chchn3hx.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -27,6 +27,7 @@
       <button id="b-undo" title="Rückgängig (Z)"></button>
       <button id="b-reset" title="Raum zurücksetzen (R)"></button>
       <button id="b-map" title="Weltkarte (M)"></button>
+      <button id="b-hint" title="Noch lösbar? (L)"></button>
       <button id="b-practice"></button>
       <button id="b-menu" title="Menü"></button>
     </nav>
@@ -39,6 +40,7 @@
     <section id="card" hidden aria-live="polite">
       <h2></h2>
       <p></p>
+      <ol hidden></ol>
       <ul></ul>
       <table hidden></table>
       <small hidden></small>
@@ -75,19 +77,21 @@
       <button id="m-new"></button>
       <button id="m-start"></button>
       <p class="help">
-        <b>PC:</b> Pfeile oder WASD, Z rückgängig, R zurücksetzen, M Karte, U Übungswelt, T Ton.<br />
+        <b>PC:</b> Pfeile oder WASD, Z rückgängig, R zurücksetzen, M Karte, L noch lösbar, U Übungswelt, T Ton.<br />
         <b>Handy:</b> Wischen für ein Feld, wischen und halten zum Weiterlaufen.<br />
         <b>Üben:</b> In der Übungswelt gibt es zu jedem Bauteil einen kleinen Raum. Du kannst jederzeit hin und zurück, beide Stände bleiben.<br />
         <b>Stadion:</b> Direkt am Ball rollt er ein Feld mit. Mit mindestens einem Schritt Anlauf fliegt er bis zum Hindernis, auch über Hürden. Mitspieler drehst du, indem du gegen sie läufst. Wer weiße Striche neben sich hat, bewegt sich mit dir, aber nur auf dieser Linie. Aus Pfützen holt den Ball nur ein Schuss.<br />
         <b>Leuchtturm:</b> Alle Lampen müssen zugleich leuchten, farbige nur bei Licht in ihrer Farbe. Tiv schiebt Spiegel, Prismen und Farbglas, drehen lassen sich nur die runden, verschraubten Spiegel: dagegenlaufen. Tivs Schatten hält das Licht auf.<br />
         <b>Wege:</b> Offene Türen bleiben offen. Du kannst jederzeit umkehren, auch aus einem ungelösten Raum.<br />
         <b>Zeit:</b> Die Uhr läuft nur in ungelösten Räumen und steht bei offenen Texten und Menüs.<br />
-        <b>Punkte:</b> Jeder Raum auf deinem Weg bringt bis zu 2.500: 1.000 für wenige Züge, 750 für die Zeit, je 375 für wenig „Zurück“ und wenig „Raum neu“. Übersprungene Räume bringen keine.
+        <b>Sterne:</b> Jeder Raum hat fünf: gelöst, wenige Züge, sehr wenige Züge, gute Zeit, wenig „Zurück“ und „Raum neu“. Was du einmal geholt hast, bleibt, die übrigen kannst du in einem neuen Durchlauf nachholen.<br />
+        <b>Noch lösbar?</b> Kostet einen Stern. Du erfährst, ob der Raum von hier aus noch zu schaffen ist, und wenn nicht, wie weit du zurückmusst.<br />
+        <b>Kapseln:</b> Für jeden gelösten Raum gibt es eine mit einem Skin. Jeder Stern des Raums ist ein Dreh am Schlüssel, und jeder Dreh kann sie selten oder legendär machen.
       </p>
     </dialog>
     <dialog id="chest" aria-labelledby="c-title">
       <canvas id="c-art" aria-hidden="true"></canvas>
-      <button id="c-open" aria-label="Truhe öffnen"><span>Drück auf die Truhe</span></button>
+      <button id="c-open" ><span></span></button>
       <p id="c-info"></p>
       <div>
         <p id="c-tier"></p>
@@ -100,7 +104,7 @@
     </dialog>
     <dialog id="skins" aria-labelledby="k-title">
       <h2 id="k-title"></h2>
-      <p>Für jeden Raum, den du zum ersten Mal löst, gibt es eine Truhe. Jede Map hat ihre eigenen Skins, tragen kannst du sie überall.</p>
+      <p>Für jeden Raum, den du zum ersten Mal löst, gibt es eine Kapsel. Je mehr Sterne du im Raum holst, desto eher wird sie selten oder legendär. Jede Map hat ihre eigenen Skins, tragen kannst du sie überall.</p>
       <div id="k-list"></div>
       <button id="k-close"></button>
     </dialog>
