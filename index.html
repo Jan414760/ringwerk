@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#14110f" />
     <title>Tiv</title>
-    <meta name="description" content="Vier Karten voller Schiebe-Rätsel: eine Maschine, die nach außen wächst, ein vergessenes Stadion, ein enges Parkhaus und ein dunkler Leuchtturm." />
+    <meta name="description" content="Fünf Karten voller Rätsel: eine Maschine, die nach außen wächst, ein vergessenes Stadion, ein enges Parkhaus, ein dunkler Leuchtturm und ein verlassener Reiterhof." />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Tiv" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-C0iwnJJQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DLjck8wo.css">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-CS4Fzey8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CBdEXbPf.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -37,6 +37,7 @@
       <button data-dir="1" aria-label="Rechts"></button>
       <button data-dir="2" aria-label="Runter"></button>
     </div>
+    <button id="b-off" class="main" hidden></button>
     <section id="card" hidden aria-live="polite">
       <h2></h2>
       <p></p>
@@ -49,7 +50,7 @@
     </section>
     <dialog id="start" aria-labelledby="s-title">
       <div id="s-top"><canvas id="s-scene" aria-hidden="true"></canvas><h1 id="s-title">Tiv</h1></div>
-      <div id="s-maps" role="group" aria-label="Karte wählen"><button data-map="ring">Ringwerk</button><button data-map="stadium">Stadion</button><button data-map="garage">Parkhaus</button><button data-map="lighthouse">Leuchtturm</button></div>
+      <div id="s-maps" role="group" aria-label="Karte wählen"><button data-map="ring">Ringwerk</button><button data-map="stadium">Stadion</button><button data-map="garage">Parkhaus</button><button data-map="lighthouse">Leuchtturm</button><button data-map="ranch">Reiterhof</button></div>
       <canvas id="s-plan" aria-hidden="true"></canvas>
       <p id="s-info"></p>
       <button id="s-go" class="main"><b></b><span></span></button>
@@ -83,10 +84,11 @@
         <b>Üben:</b> In der Übungswelt gibt es zu jedem Bauteil einen kleinen Raum. Du kannst jederzeit hin und zurück, beide Stände bleiben.<br />
         <b>Stadion:</b> Direkt am Ball rollt er ein Feld mit. Mit mindestens einem Schritt Anlauf fliegt er bis zum Hindernis, auch über Hürden. Mitspieler drehst du, indem du gegen sie läufst. Wer weiße Striche neben sich hat, bewegt sich mit dir, aber nur auf dieser Linie. Aus Pfützen holt den Ball nur ein Schuss.<br />
         <b>Leuchtturm:</b> Alle Lampen müssen zugleich leuchten, farbige nur bei Licht in ihrer Farbe. Tiv schiebt Spiegel, Prismen und Farbglas, drehen lassen sich nur die runden, verschraubten Spiegel: dagegenlaufen. Tivs Schatten hält das Licht auf.<br />
+        <b>Reiterhof:</b> Lauf in ein Pferd, dann sitzt Tiv auf, Absteigen mit Leertaste oder Knopf. Pferde galoppieren bis zum nächsten Hindernis und springen über Hürden, über Gräben nur mit Anlauf. Im Heu bleiben sie stehen, durch Gatter geht Tiv nur zu Fuß.<br />
         <b>Wege:</b> Offene Türen bleiben offen. Du kannst jederzeit umkehren, auch aus einem ungelösten Raum.<br />
         <b>Zeit:</b> Die Uhr läuft nur in ungelösten Räumen und steht bei offenen Texten und Menüs.<br />
         <b>Sterne:</b> Jeder Raum hat fünf: gelöst, wenige Züge, sehr wenige Züge, gute Zeit, wenig „Zurück“ und „Raum neu“. Was du einmal geholt hast, bleibt, die übrigen kannst du in einem neuen Durchlauf nachholen.<br />
-        <b>Endlos:</b> Kleine Räume aus allen vier Karten, mit der Zeit schwerer. Jeder bringt einen Stern, mit wenigen Zügen zwei. Mit „Anderer“ überspringst du einen.<br />
+        <b>Endlos:</b> Kleine Räume aus Ringwerk, Stadion, Parkhaus und Leuchtturm, mit der Zeit schwerer. Jeder bringt einen Stern, mit wenigen Zügen zwei. Mit „Anderer“ überspringst du einen.<br />
         <b>Noch lösbar?</b> Kostet drei Sterne. Du erfährst, ob der Raum von hier aus noch zu schaffen ist, und wenn nicht, wie weit du zurückmusst.<br />
         <b>Kapseln:</b> Für jeden gelösten Raum gibt es eine mit einem Skin. Jeder Stern des Raums ist ein Dreh am Schlüssel, und jeder Dreh kann sie selten oder legendär machen.
       </p>
@@ -122,6 +124,6 @@
       <h2></h2>
       <div></div>
       <button id="e-close"></button>
-    </dialog>
+    </dialog>
   </body>
 </html>

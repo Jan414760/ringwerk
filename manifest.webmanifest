@@ -1,7 +1,7 @@
 {
   "name": "Tiv",
   "short_name": "Tiv",
-  "description": "Vier Karten voller Schiebe-Rätsel: eine Maschine, die nach außen wächst, ein vergessenes Stadion, ein enges Parkhaus und ein dunkler Leuchtturm.",
+  "description": "Fünf Karten voller Rätsel: eine Maschine, die nach außen wächst, ein vergessenes Stadion, ein enges Parkhaus, ein dunkler Leuchtturm und ein verlassener Reiterhof.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
