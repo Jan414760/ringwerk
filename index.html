@@ -12,8 +12,8 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-CS4Fzey8.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CBdEXbPf.css">
+    <script type="module" crossorigin src="./assets/index-Dsk0r0No.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CaKjSTWk.css">
   </head>
   <body>
     <canvas id="view" aria-label="Spielfeld"></canvas>
@@ -84,7 +84,7 @@
         <b>Üben:</b> In der Übungswelt gibt es zu jedem Bauteil einen kleinen Raum. Du kannst jederzeit hin und zurück, beide Stände bleiben.<br />
         <b>Stadion:</b> Direkt am Ball rollt er ein Feld mit. Mit mindestens einem Schritt Anlauf fliegt er bis zum Hindernis, auch über Hürden. Mitspieler drehst du, indem du gegen sie läufst. Wer weiße Striche neben sich hat, bewegt sich mit dir, aber nur auf dieser Linie. Aus Pfützen holt den Ball nur ein Schuss.<br />
         <b>Leuchtturm:</b> Alle Lampen müssen zugleich leuchten, farbige nur bei Licht in ihrer Farbe. Tiv schiebt Spiegel, Prismen und Farbglas, drehen lassen sich nur die runden, verschraubten Spiegel: dagegenlaufen. Tivs Schatten hält das Licht auf.<br />
-        <b>Reiterhof:</b> Lauf in ein Pferd, dann sitzt Tiv auf, Absteigen mit Leertaste oder Knopf. Pferde galoppieren bis zum nächsten Hindernis und springen über Hürden, über Gräben nur mit Anlauf. Im Heu bleiben sie stehen, durch Gatter geht Tiv nur zu Fuß.<br />
+        <b>Reiterhof:</b> Lauf in ein Pferd, dann sitzt Tiv auf. Pferde springen zwei Felder vor und eins zur Seite, auch über Mauern. Handy: auf ein leuchtendes Feld tippen oder ein L wischen, zum Absteigen auf eine Fußspur tippen. PC: Auf jedem leuchtenden Feld steht seine Taste (U I O P, J K L Ö), WASD und Pfeile steigen ab. Oder alles mit der Maus: Feld, Pferd oder Tür anklicken. L und U gelten in ungelösten Räumen dort nur fürs Springen, „Lösbar?“ und „Üben“ gehen über die Knöpfe.<br />
         <b>Wege:</b> Offene Türen bleiben offen. Du kannst jederzeit umkehren, auch aus einem ungelösten Raum.<br />
         <b>Zeit:</b> Die Uhr läuft nur in ungelösten Räumen und steht bei offenen Texten und Menüs.<br />
         <b>Sterne:</b> Jeder Raum hat fünf: gelöst, wenige Züge, sehr wenige Züge, gute Zeit, wenig „Zurück“ und „Raum neu“. Was du einmal geholt hast, bleibt, die übrigen kannst du in einem neuen Durchlauf nachholen.<br />
@@ -119,6 +119,12 @@
         <button id="f-wear" class="main"></button>
         <button id="f-done"></button>
       </div>
+    </dialog>
+    <dialog id="sure" aria-labelledby="a-title">
+      <h2 id="a-title"></h2>
+      <p></p>
+      <button id="a-no" class="main"></button>
+      <button id="a-yes"></button>
     </dialog>
     <dialog id="endings">
       <h2></h2>
